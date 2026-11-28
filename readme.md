@@ -30,9 +30,9 @@ Whether you're collecting reference images, saving website graphics, or download
 
 ## Screenshots
 
-![Bulk Download Images Screenshot](https://raw.githubusercontent.com/BayHatter/Bulk-Download-Images/main/Screenshot_1.png)
-![Bulk Download Images Screenshot](https://raw.githubusercontent.com/BayHatter/Bulk-Download-Images/main/Screenshot_2.png)
-![Bulk Download Images Screenshot](https://raw.githubusercontent.com/BayHatter/Bulk-Download-Images/main/Screenshot_3.png)
+![Bulk Download Images Screenshot](https://raw.githubusercontent.com/BayHatter/Bulk-Download-Images/main/screenshot_1.png)
+![Bulk Download Images Screenshot](https://raw.githubusercontent.com/BayHatter/Bulk-Download-Images/main/screenshot_2.png)
+![Bulk Download Images Screenshot](https://raw.githubusercontent.com/BayHatter/Bulk-Download-Images/main/screenshot_3.png)
 
 ## Supported Browsers
 
